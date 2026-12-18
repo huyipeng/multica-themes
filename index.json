@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T00:35:50.239Z",
+  "generated_at": "2026-12-18T11:19:16.006Z",
   "themes": [
     {
       "id": "linen",
@@ -182,7 +182,7 @@
       },
       "screenshots": {
         "light": "screenshots/fatfish-deepsea/light-8a129032c86d.png",
-        "dark": "screenshots/fatfish-deepsea/dark-288c769d10c9.png"
+        "dark": "screenshots/fatfish-deepsea/dark-af08670f25ad.png"
       },
       "updated_at": "2026-11-18T01:50:04Z"
     },
